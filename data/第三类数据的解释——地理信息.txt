@@ -1,0 +1,8 @@
+1.Cities.csv（所有比赛举办城市的总清单）
+（1）CityID：4位编号作为城市唯一标识
+（2）City：城市名称
+（3）State：城市所在州的缩写
+2.MGameCities.csv和WGameCities.csv（只记录了09年以后的数据）
+（1）CityID：4位编号作为城市唯一标识
+（2）CRType：取值为Regular/NCAA/Secondary，分别为常规赛，疯狂三月锦标赛，次级锦标赛（季后赛，也就是说没选进疯狂三月锦标赛的可以去参加这个次级锦标赛，发生时间和疯狂三月平行）
+（3）Season，DayNum，WTeamID，LTeamID：这些含义与之前一致

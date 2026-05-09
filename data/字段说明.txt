@@ -1,0 +1,7 @@
+### 改善一下数据集，看看能不能得到更加有用的信息，希望结合一下排名信息，就是统计一下每支队伍在每个赛季末（大概RankingDayNum
+大于100都可以算作是赛季末）的平均排名，加入到team_regular_season_summary11作为一个新的列，要用到的df为df_MMasseyOrdinals，字段为（1）Season：赛季年份
+（2）RankingDayNum：取值范围是0-133
+（3）TeamID：球队的ID（只包含了D1的球队）
+（4）SystemName：评分用到的一个体系
+（5）OrdinalRank：球队的名次
+如果查不到排名的记录为NAN即可

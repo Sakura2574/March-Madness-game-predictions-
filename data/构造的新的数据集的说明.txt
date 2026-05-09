@@ -1,0 +1,9 @@
+1.team_regular_season_summary
+Season	赛季
+TeamID	球队 ID
+total_games	总场次
+total_wins	胜场数
+win_rate	胜率
+avg_points	场均得分
+avg_opp_points	场均失分
+avg_point_diff	场均净胜分

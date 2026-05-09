@@ -1,0 +1,20 @@
+1.本模块提供了逐场比赛的球队计数统计数据（包括罚球出手数，防守篮板数，失误数），对后续数据的字段进行统一说明：（03年以后才有）
+（1）WFGM：胜队投篮命中数（2分+3分）
+（2）WFGA：胜队投篮出手数（2分+3分）
+（3）WFGM3：胜队三分球命中数
+（4）WFGA3：胜队三分出手数
+（5）WFTM：胜队罚球命中数
+（6）WFTA：胜队罚球出手数
+（7）WOR：胜队进攻篮板数
+（8）WDR：胜队防守篮板数
+（9）WAst：胜队助攻数（可以衡量团队协作能力）
+（10）WTO：胜队失误数
+（11）WStl：胜队抢断数
+（12）WBlk：胜队盖帽数 （11-12属于防守成功中的高光时刻）
+（13）WPF：胜队犯规数
+（14）将上述W开头替换为L开头的表示失败队的（1）-（13）的数据
+2.MRegularSeasonDetailedResult.csv和WRegularSeasonDetailedResult.csv
+记录了常规赛阶段的比赛详细记述的统计记录
+3.MNCAAATourneyDetailedResults.csv和WNCAAATourneyDetailedResults.csv
+记录了疯狂三月（NCAA锦标赛）的所有比赛
+

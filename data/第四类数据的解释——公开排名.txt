@@ -1,0 +1,7 @@
+本模块提供了自2003赛季起，男子组球队在数十个主流评分体系下的每周排名数据
+1.MMasseyOrdinals.csv
+（1）Season：赛季年份
+（2）RankingDayNum：取值范围是0-133
+（3）TeamID：球队的ID（只包含了D1的球队）
+（4）SystemName：评分用到的一个体系
+（5）OrdinalRank：球队的名次
